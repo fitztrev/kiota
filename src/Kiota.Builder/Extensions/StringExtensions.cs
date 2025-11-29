@@ -250,7 +250,7 @@ public static partial class StringExtensions
         {'?', "QuestionMark"},
         {'~', "Tilde" },
         {'@', "At"},
-        {'½', "Half"},
+        // {'½', "Half"},
     };
 
     /// <summary>
