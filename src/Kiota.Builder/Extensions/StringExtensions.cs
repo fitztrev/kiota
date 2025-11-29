@@ -249,7 +249,8 @@ public static partial class StringExtensions
         {'>', "GreaterThan"},
         {'?', "QuestionMark"},
         {'~', "Tilde" },
-        {'@', "At"}
+        {'@', "At"},
+        {'½', "Half"},
     };
 
     /// <summary>

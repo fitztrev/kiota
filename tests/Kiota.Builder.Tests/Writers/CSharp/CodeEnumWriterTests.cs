@@ -87,6 +87,7 @@ public sealed class CodeEnumWriterTests : IDisposable
     [InlineData("?", "QuestionMark")]
     [InlineData("$", "Dollar")]
     [InlineData("~", "Tilde")]
+    [InlineData("½", "Half")]
     [InlineData("double", "Double")]
     [InlineData("string", "String")]
     [InlineData("Invalid lorem’s", "InvalidLoremS")]

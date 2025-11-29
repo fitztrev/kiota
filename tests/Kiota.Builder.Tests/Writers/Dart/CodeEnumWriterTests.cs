@@ -71,10 +71,25 @@ public sealed class CodeEnumWriterTests : IDisposable
         Assert.Contains($"///  {option.Documentation.DescriptionTemplate}", result);
     }
     [Fact]
-    public void WritesEnumSerializationValue()
+    public void WritesEnumSerializationValueForPlus()
     {
         var OptionName = "plus1";
         var SerializationValue = "+1";
+        var option = new CodeEnumOption
+        {
+            Name = OptionName,
+            SerializationName = SerializationValue
+        };
+        currentEnum.AddOption(option);
+        writer.Write(currentEnum);
+        var result = tw.ToString();
+        Assert.Contains($"{OptionName}('{SerializationValue}')", result);
+    }
+    [Fact]
+    public void WritesEnumSerializationValueForHalf()
+    {
+        var OptionName = "halfHalf";
+        var SerializationValue = "½-½";
         var option = new CodeEnumOption
         {
             Name = OptionName,
